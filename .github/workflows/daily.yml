@@ -1,0 +1,37 @@
+name: Update and publish site
+on:
+  schedule:
+    - cron: "47 1 * * *" # 7:17 am in India
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency: site
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - name: Get today's numbers
+        continue-on-error: true
+        run: python sync.py
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      - name: Save them
+        run: |
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add data.json img
+          git diff --cached --quiet || (git commit -m "Daily update" && git push)
+      - run: mkdir _site && cp -r index.html data.json img _site/
+      - uses: actions/upload-pages-artifact@v3
+      - id: deploy
+        uses: actions/deploy-pages@v4

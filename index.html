@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>PandaTalksTech</title>
+<meta name="claude:search" content="Personal website of the Indian gaming and tech creator PandaTalksTech. Shows follower counts, latest YouTube Shorts and Instagram Reels, most-watched videos, brand collabs and a contact email. Black page with pink and blue neon lettering around a portrait. Also a creator homepage, link in bio or portfolio.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Controller mods, gaming gear and tech news in Hindi, by Abhishek Chhabra from Delhi NCR.">
+<meta property="og:title" content="PandaTalksTech"><meta property="og:description" content="Controller mods, gaming gear and tech news in Hindi."><meta property="og:image" content="https://pandatalkstech.github.io/img/share.jpg"><meta property="og:url" content="https://pandatalkstech.github.io/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@700&family=Barlow:wght@500;600;700&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{color-scheme:dark;background:#000;color:#fff;font:500 17px/1.5 Barlow,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:6px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+nav{position:sticky;top:0;z-index:9;background:#000}
+nav .w{display:flex;align-items:center;gap:6px 26px;height:62px;font-weight:600}
+nav a{line-height:44px;white-space:nowrap}nav a:first-child{margin-right:auto;font:400 20px/44px Anton,Impact,sans-serif}nav a:hover{color:#ff7dbd}
+.hero{background:radial-gradient(46vw 90% at 0 55%,#ff0a7899,#ff0a7800 78%),radial-gradient(46vw 90% at 100% 55%,#0a6bffa6,#0a6bff00 78%),radial-gradient(40vw 60% at 50% 40%,#5a12b866,#0000 78%);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:22%;background:linear-gradient(#0000,#000)}
+.lock{position:relative;width:min(100%,max(560px,112svh));margin:auto;aspect-ratio:794/610;container-type:inline-size}
+.lock>*{position:absolute}
+.lock b{font:400 33cqw/1 Anton,Impact,sans-serif;inset:0 0 auto;text-align:center}
+.lock .me{width:70.5%;left:14.75%;top:13%}
+.lock .fade{inset:auto 0 0;height:44%;background:linear-gradient(#0000,#000c 62%,#000);-webkit-mask:linear-gradient(90deg,#0000,#000 28% 72%,#0000);mask:linear-gradient(90deg,#0000,#000 28% 72%,#0000)}
+.lock svg{z-index:1;inset:0;width:100%;height:100%;overflow:visible}
+.intro{display:grid;grid-template-columns:1fr auto;gap:22px 48px;align-items:center;padding-block:26px 40px}
+h1{font:700 clamp(32px,4vw,46px)/1.05 "Barlow Condensed",sans-serif;text-wrap:balance}
+.intro p{color:#ddd8ea;max-width:60ch;margin-top:10px;font-size:18px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:12px;font:700 17px Barlow,sans-serif;white-space:nowrap;border:0;cursor:pointer;color:#fff}
+.p{background:#e0126f}.p:hover{background:#f7288a}.u{background:#0c62d6}.u:hover{background:#2580ff}
+.stats{border:2px solid #0000;border-radius:20px;background:linear-gradient(#0a0712,#0a0712) padding-box,linear-gradient(90deg,#ff2d92,#a24dff 50%,#22a7ff) border-box;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;padding:28px 12px;gap:24px 8px}
+.stats dd{margin:0;font:400 clamp(38px,5.4vw,66px)/1 Anton,Impact,sans-serif;min-height:1em}.stats div{display:flex;flex-direction:column-reverse;gap:8px}.stats dt{font-weight:600;color:#ddd8ea}
+section{padding-block:clamp(48px,7vw,88px) 0}
+.top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 24px;margin-bottom:22px}
+h2{font:400 clamp(32px,4.4vw,50px)/1.05 Anton,Impact,sans-serif}
+.top p,.note{color:#b5aec8}
+.row{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(158px,21vw,226px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-color:#5b4a86 #0000}
+.row a{scroll-snap-align:start}
+.v img{width:100%;aspect-ratio:240/380;object-fit:cover;border-radius:12px;background:#171226}
+.v strong{display:block;font:400 21px/1.1 Anton,Impact,sans-serif;margin:12px 0 4px}.v span{display:block;line-height:1.3;color:#ddd8ea;font-size:16px}
+.v:hover span,.br:hover span{color:#fff;text-decoration:underline}
+.ar{display:flex;gap:8px}.ar button{width:46px;height:46px;border-radius:50%;border:0;background:#241a3d;color:#fff;cursor:pointer;display:grid;place-items:center}.ar button:hover{background:#3b2a66}
+.ar svg{width:20px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.hits{display:grid;grid-template-columns:1.72fr repeat(3,1fr);gap:20px 16px}
+.hits .v:first-child{grid-row:span 2;display:flex;flex-direction:column}.hits .v:first-child img{flex:1;height:0;min-height:320px;aspect-ratio:auto}
+.hits .v:first-child strong{font-size:clamp(38px,5vw,60px);margin-top:16px}.hits .v:first-child span{font-size:19px}
+.hits .v:not(:first-child) img{aspect-ratio:4/5;object-position:50% 20%}
+.hits .v:last-child:nth-child(6){grid-column:span 2}.hits .v:last-child:nth-child(6) img{aspect-ratio:8/4.86;object-position:50% 42%}
+.ig{margin-top:clamp(48px,7vw,88px);padding-block:clamp(40px,5vw,64px);background:linear-gradient(100deg,#5c0a3c,#3a1170 55%,#0b3a8f)}
+.ig .top p{color:#eadff5}.ig .row{scrollbar-color:#ffffff80 #0000}
+.brs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.br{display:flex;gap:18px;align-items:center}.br img{width:118px;aspect-ratio:3/4.4;object-fit:cover;border-radius:12px;flex:none}
+.br strong{display:block;font:400 28px/1 Anton,Impact,sans-serif}.br span{display:block;font-weight:600;margin:8px 0 4px;line-height:1.25}.br i{font-style:normal;color:#b5aec8}
+.end{display:grid;grid-template-columns:1fr minmax(0,380px);align-items:center;gap:20px}
+.end p{color:#ddd8ea;margin:14px 0 22px;max-width:52ch;font-size:18px}.mail{font:700 clamp(21px,3vw,30px)/1.2 "Barlow Condensed",sans-serif;display:block;margin-bottom:18px;overflow-wrap:anywhere}
+footer{color:#a79fbd;font-size:15px;padding-block:22px 34px}
+@media(max-width:860px){.intro{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.hits{grid-template-columns:repeat(3,1fr)}.hits .v:first-child{grid-column:span 2}.hits .v:last-child:nth-child(6){grid-column:auto}.hits .v:last-child:nth-child(6) img{aspect-ratio:4/5}.brs{gap:16px}.br{display:block}.br img{width:100%;aspect-ratio:4/5;margin-bottom:12px}}
+@media(max-width:620px){nav a:nth-child(n+2):not(:last-child){display:none}.hits{grid-template-columns:1fr 1fr}.hits .v:first-child{display:block}.hits .v:first-child img{height:auto;aspect-ratio:326/440;object-position:50% 0}.hits .v:last-child:nth-child(6){grid-column:span 2}.hits .v:last-child:nth-child(6) img{aspect-ratio:3/2}.brs{grid-template-columns:1fr}.br{display:flex}.br img{width:118px;margin:0;aspect-ratio:3/4.4}.ar{display:none}.end{grid-template-columns:1fr}.end img{width:260px;margin:auto}.b{flex:1 1 auto;padding:0 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav><div class="w"><a href="#home">PandaTalksTech</a><a href="#latest">Shorts</a><a href="#hits">Most watched</a><a href="#reels">Reels</a><a href="#brands">Collabs</a><a href="#contact">Work with me</a></div></nav>
+<header id="home"><div class="hero"><div class="lock" aria-hidden="true"><b>PANDA</b><img class="me" src="img/me.webp" alt="" width="1000" height="1000"><div class="fade"></div>
+<svg viewBox="0 0 794 610"><defs><linearGradient id="g"><stop stop-color="#ff2d92"/><stop offset=".45" stop-color="#c04dff"/><stop offset="1" stop-color="#22a7ff"/></linearGradient><filter id="f" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="9"/></filter></defs><g font-family="Anton,Impact,sans-serif" font-size="168" text-anchor="middle" fill="none" stroke-linejoin="round"><text x="397" y="578" stroke="url(#g)" stroke-width="9" filter="url(#f)" textLength="700">TALKSTECH</text><text x="397" y="578" stroke="url(#g)" stroke-width="5" textLength="700">TALKSTECH</text><text x="397" y="578" stroke="#fff" stroke-width="1.6" textLength="700">TALKSTECH</text></g></svg></div></div>
+<div class="w intro"><div><h1>Abhishek Chhabra, “Gimmick Lord” of Gaming</h1><p>I make short videos in Hindi for gamers and tech fans in India. I mod controllers, open up handhelds, 3D print odd fixes and test gear at my own desk in Delhi NCR.</p></div>
+<div class="btns"><a class="b p" href="https://www.instagram.com/pandatalkstech/">Follow on Instagram</a><a class="b u" href="https://www.youtube.com/@Pandatalktech?sub_confirmation=1">Subscribe on YouTube</a></div></div></header>
+<main><div class="w"><dl class="stats"><div><dt>YouTube subscribers</dt><dd id="subs"></dd></div><div><dt>Instagram followers</dt><dd id="fol"></dd></div><div><dt>YouTube views</dt><dd id="views"></dd></div><div><dt>YouTube videos</dt><dd id="vids"></dd></div></dl></div>
+<section id="latest"><div class="w"><div class="top"><div><h2>Latest Shorts</h2><p id="yu"></p></div><div class="ar" data-for="yt"></div></div><div class="row" id="yt" tabindex="0" role="group" aria-label="Latest YouTube Shorts"></div></div></section>
+<section id="hits"><div class="w"><div class="top"><h2>Most watched</h2></div><div class="hits" id="hl"></div></div></section>
+<div class="ig" id="reels"><div class="w"><div class="top"><div><h2>Latest Reels</h2><p id="iu"></p></div><div class="ar" data-for="igl"></div></div><div class="row" id="igl" tabindex="0" role="group" aria-label="Latest Instagram Reels"></div></div></div>
+<section id="brands"><div class="w"><div class="top"><h2>Brand collabs</h2></div><div class="brs" id="bl"></div></div></section>
+<section id="contact"><div class="w end"><div><h2>Got something worth tinkering with?</h2><p>For reviews, mods, launches and sponsored Reels or Shorts, tell me the product and what you have in mind. I’ll reply with ideas and a price.</p><a class="mail" id="mail" href="mailto:pandavile90@gmail.com">pandavile90@gmail.com</a><div class="btns"><a class="b p" href="mailto:pandavile90@gmail.com?subject=Collab%20with%20PandaTalksTech">Email me</a><button class="b u" id="copy" type="button">Copy email</button></div></div><img src="img/logo.jpg" alt="PTT neon logo" width="640" height="640"></div></section></main>
+<footer class="w">© <span id="yr">2026</span> PandaTalksTech, Delhi NCR, India</footer>
+<script>{
+const $=i=>document.getElementById(i),N=n=>{const u=n>=1e6?[1e6,'M']:n>=1e3?[1e3,'K']:[1,''];return (Math.floor(n/u[0]*10)/10).toString().replace(/^(\d{3,})\.\d$/,'$1')+u[1]},
+el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e},
+safe=(u,h)=>{try{return h.includes(new URL(u).hostname)?u:'#'}catch{return '#'}},
+link=(v,c)=>{const a=el('a',c);a.href=safe(v.url,['www.youtube.com','www.instagram.com']);const i=el('img');i.src=v.img;i.alt='';i.loading='lazy';a.append(i);return a},
+card=(v,where)=>{const a=link(v,'v');a.append(el('strong','',v.views!=null?N(v.views)+' views':'Watch the Reel'),el('span','',v.title+(where?' on '+(v.on=='instagram'?'Instagram':'YouTube'):'')));return a},
+when=(t,w)=>w+' '+new Date(t).toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric',timeZone:'Asia/Kolkata'});
+$('yr').textContent=new Date().getFullYear();
+fetch('data.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{
+const y=d.youtube,g=d.instagram;$('subs').textContent=N(y.subscribers);$('fol').textContent=N(g.followers);$('views').textContent=N(y.views);$('vids').textContent=y.videos;
+$('yu').textContent=when(d.updated.youtube,'From YouTube, updated');$('iu').textContent=when(d.updated.instagram,'From Instagram, updated');
+$('yt').append(...y.latest.map(v=>card(v)));$('igl').append(...g.latest.map(v=>card(v)));$('hl').append(...d.hits.map(v=>card(v,1)));
+$('bl').append(...d.brands.map(v=>{const a=link(v,'br'),b=el('div');b.append(el('strong','',v.brand),el('span','',v.title),el('i','',N(v.views)+' views on YouTube'));a.append(b);return a}))
+}).catch(()=>{$('yu').textContent='The video list could not load. Refresh to try again.'});
+document.querySelectorAll('.ar').forEach(a=>[[-1,'Previous','M15 4 7 12l8 8'],[1,'Next','m9 4 8 8-8 8']].forEach(([s,l,p])=>{const b=el('button');b.type='button';b.ariaLabel=l;b.innerHTML='<svg viewBox="0 0 24 24"><path d="'+p+'"/></svg>';b.onclick=()=>{const r=$(a.dataset.for);r.scrollBy({left:s*r.clientWidth*.8,behavior:'smooth'})};a.append(b)}));
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText('pandavile90@gmail.com');$('copy').textContent='Copied'}catch{getSelection().selectAllChildren($('mail'))}};
+}</script></body></html>
